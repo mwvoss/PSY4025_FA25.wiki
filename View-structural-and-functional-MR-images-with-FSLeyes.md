@@ -3,7 +3,7 @@
 * [ ] open MR images with fsleyes <br/>
 * [ ] distinguish between structural and functional images in contrast, resolution, and dimensions <br/>
 * [ ] use fsleyes to identify the coordinates and intensity at the cursor location, and toggle images on/off <br/>
-* [ ] view the timeseries of a functional image
+* [ ] view the timeseries of a functional image and understand what it means
 <br/>
 
 **Access FastX** through the remote login: <br>
@@ -59,7 +59,7 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 >  2.0. Does the functional image have more or less anatomical detail than the structural T1 image? <br>
 >  2.1. What kinds of tissues are the brightest and darkest? <br>
 >  2.2. How many dimensions are there in the functional image? <br>
->  2.3. Use the menu at the top-left of your screen to view the BOLD timeseries for a voxel: View -> Time Series. How does the timeseries compare inside vs. outside the brain.  <br>
+>  2.3. Use the menu at the top-left of your screen to view the BOLD timeseries for a voxel: View -> Time Series. How does the timeseries compare inside vs. outside the brain? What do the numbers represent for the y-axis of the timeseries? <br>
 <br>
 
 **Example with timeseries viewer on:** <br>
