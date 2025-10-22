@@ -16,6 +16,7 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 *  Type `pwd`. Where are you in the computer filesystem?
 *  Type `ls`. What other files are here? 
 *  To make a new folder using the terminal type `mkdir fmriLab`
+*  Move yourself into the folder with data by typing `cd fmriLab`
 
 
 **Second prep step**, download some images: <br/>
