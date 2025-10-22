@@ -34,10 +34,12 @@ https://fastx.divms.uiowa.edu:3443/  <br/>
 **Open an image with fsleyes**: <br/>
 *  Click on `File` -> `Add from file`
 *  Open the file named `sub-97-T1w_defaced.nii.gz`
+*  Overlay another file, open the file named `sub-97-T1w_brain.nii.gz`
+*  Change the color scale of the top image to see what is different
 <br/>
 
 **Understanding the T1 image: Try to answer these questions with your neighbors** <br>
->   1.0. "defaced" means the face has been removed from the image, why do you think we did that? <br>
+>   1.0. "defaced" means the face has been removed from the image, why do you think we did that? How does the defaced image differ from the other image we added? <br>
 >   1.1. What kinds of tissues are the brightest and darkest? <br>
 >   1.2. Place your cursor at different places in the image and see how it affects coordinates  <br>
 >   1.3. In addition to the coordinate location of your cursor, what additional information is being shown here? <br>
