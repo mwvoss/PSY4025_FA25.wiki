@@ -69,7 +69,7 @@ We will use the steps you learned from last block to preprocess the resting-stat
 x=34 (top row), y=-12 (middle row), z=24 (lower row)
   - With the filtered_func_data selected, select View -> Timeseries, and you should see a timeseries plot on the bottom panel of fsleyes, like below
 
-<img width="80%" height="799" alt="funcTimeseries" src="https://github.com/user-attachments/assets/fd84c8ea-9f58-4015-824f-e50b3fc2ef3f" />
+<img width="80%" height="80%" alt="funcTimeseries" src="https://github.com/user-attachments/assets/fd84c8ea-9f58-4015-824f-e50b3fc2ef3f" />
 
   - Now if you toggle UP the structural image, you can see the timeseries is from the hand "knob" area of the right motor cortex
 
