@@ -71,24 +71,28 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
 
 <img width="100%" height="799" alt="funcTimeseries" src="https://github.com/user-attachments/assets/fd84c8ea-9f58-4015-824f-e50b3fc2ef3f" />
 
+  - Now if you toggle UP the structural image, you can see the timeseries is from the hand "knob" area of the right motor cortex
+
+<img width="100%" height="798" alt="funcTimeseriesWithStruc" src="https://github.com/user-attachments/assets/9fa859b0-1392-400c-8316-031c61e4d43c" />
 
 
+## Step 3. Add another timeseries from the left motor cortex to see their coupling, or functional connectivity
+   - We will now add another timeseries in the same network, to see the coupling of the right and left motor cortex at rest
+   - Scale the right motor cortex timeseries by selecting Plotting mode: Normalised 
+   - Add the normalised plot to be "fixed" in the timeseries window by clicking the + in the plot list and keep the line blue
+   - Now select the filtered_func_data image again, and enter the following x y z coordinate for scanner anatomical space: \
+x=-33 (top row), y=-33 (middle row), z=24 (lower row). Another timeseries will appear in normalised units.
+   - Add the new timeseries to also be "fixed" in the timeseries window by clicking the + in the plot list and change the line color to red
+
+<img width="1584" height="798" alt="Lmot" src="https://github.com/user-attachments/assets/dc776ac5-34c3-46bc-80a2-5b824e785458" />
 
 
+## Technical Assignment: Demonstrated a completed exercise for our right and left motor cortex plot, and add your own third region of interest 
+   - Turn in a screen shot of your completed exercise with the timeseries of the right and left motor cortex shown in the bottom panel
+   - Plot the right motor cortex in blue
+   - Plot the left motor cortex in red
+   - Pick a third region in the brain that you think should NOT have strong functional connectivity with the right motor cortex, and plot it in green. When you turn in your assignment, write a sentence about what region you chose and why. 
 
-
-## Technical Assignment. Run the same seed analysis for the "task state" by using the flanker data  
-   - Replicate all the steps above with sub-001 but use their flanker data as input (`sub-001_task-flanker_bold.nii.gz`)
-   - I suggest you name your .feat folder something distinct, like `flanker_rmot.feat`
-   - Create a seed map for the right motor cortex, that you threshold at r>.70 like above, and display your timeseries in fsleyes
-   - Overlay your seedmap from resting state, threshold at r>.70, and display the map in a different color
-   - Are they more similar or different than you expected and why?
-  
-   - With your task timeseries and thresholded seedmaps from rest and task in view, save your work by taking a screenshot with these steps:
-       - Applications -> Accessories -> Scroll down to `Screenshot`
-       - Select a region -> use your cursor to select your fsleyes display
-       - Save your map as: `hawkid_rmot_seedmaps.png` 
-       - Upload this `.png` file to ICON to turn in your technical assignment
 
 <br/>
 <br/>
