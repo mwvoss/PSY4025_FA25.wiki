@@ -67,24 +67,14 @@ We will use the steps you learned from last block to preprocess the resting-stat
   - In the Overlay list panel, select filtered_func_data image 
   - To navigate to the right motor cortex, enter the following x y z coordinate for scanner anatomical space: \
 x=34 (top row), y=-12 (middle row), z=24 (lower row)
+  - With the filtered_func_data selected, select View -> Timeseries, and you should see a timeseries plot on the bottom panel of fsleyes, like below
 
-<img width="1468" alt="Screen Shot 2023-11-16 at 9 45 47 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/b6db0faf-87f5-4029-b6d2-2fd30e92719d">
+<img width="1587" height="799" alt="funcTimeseries" src="https://github.com/user-attachments/assets/fd84c8ea-9f58-4015-824f-e50b3fc2ef3f" />
 
 
-## Step 3. Create a functional connectivity seed map using fsleyes and save it as a nifti file. 
 
-  - With your cursor on your seed mask, go to `View` -> `Timeseries`
-  - With your cursor still on your seed mask, go to `Tools` -> `Seed correlation (Pearson)` - what do you see?!
-  - Notice we now have a new image in our Overlay list, and we can explore it's range and distribution to understand it more
-  - Based on the distribution, what would be a reasonable threshold to try to replicate the seed map at the start of the tutorial?
-  - **Save your seedmap** in an image by clicking on the disk to the left of the image name in your Overlay list. Your saved image will end in `.nii.gz` which is a "nifti file" that you can open again in fsl later.
 
-<img width="1461" alt="Screen Shot 2023-11-16 at 10 14 25 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/adff8702-7621-45bd-a832-ea2b6bae9e5d">
 
-## Step 4. Threshold your functional connectivity seed map 
-   - Below is an example of steps in fsleyes for thresholding your seedmap to keep only the voxels with the strongest correlation to your seed.
-
-<img width="1082" alt="Screen Shot 2023-11-17 at 10 43 29 AM" src="https://github.com/mwvoss/PSY4025_FA23/assets/24663988/2409f38b-9bc7-469f-8ad2-f0c743135937">
 
 
 ## Technical Assignment. Run the same seed analysis for the "task state" by using the flanker data  
