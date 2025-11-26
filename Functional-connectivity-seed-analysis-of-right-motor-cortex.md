@@ -90,7 +90,7 @@ x=-33 (top row), y=-33 (middle row), z=24 (lower row). Another timeseries will a
 ## Technical Assignment: Demonstrate a completed exercise for our resting state right and left motor cortex plot, and add your own third region of interest 
    - Plot the right motor cortex as shown above in blue
    - Plot the left motor cortex as shown above in red
-   - Pick a third region in the brain that you think should NOT have strong functional connectivity with the right motor cortex, and plot it in green. When you turn in your assignment, write a sentence about what region you chose and why. 
+   - Pick a third region in the brain that you think should NOT have strong functional connectivity with the right motor cortex, and plot it in green. 
 
 <br/>
 <br/>
