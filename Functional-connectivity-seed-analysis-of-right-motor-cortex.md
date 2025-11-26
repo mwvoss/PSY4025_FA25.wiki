@@ -73,7 +73,7 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
 
   - Now if you toggle UP the structural image, you can see the timeseries is from the hand "knob" area of the right motor cortex
 
-<img width="100%" height="798" alt="funcTimeseriesWithStruc" src="https://github.com/user-attachments/assets/9fa859b0-1392-400c-8316-031c61e4d43c" />
+<img width="80%" height="80%" alt="funcTimeseriesWithStruc" src="https://github.com/user-attachments/assets/9fa859b0-1392-400c-8316-031c61e4d43c" />
 
 
 ## Step 3. Add another timeseries from the left motor cortex to see their coupling, or functional connectivity
@@ -84,7 +84,7 @@ x=34 (top row), y=-12 (middle row), z=24 (lower row)
 x=-33 (top row), y=-33 (middle row), z=24 (lower row). Another timeseries will appear in normalised units.
    - Add the new timeseries to also be "fixed" in the timeseries window by clicking the + in the plot list and change the line color to red
 
-<img width="1584" height="798" alt="Lmot" src="https://github.com/user-attachments/assets/dc776ac5-34c3-46bc-80a2-5b824e785458" />
+<img width="80%" height="80%" alt="Lmot" src="https://github.com/user-attachments/assets/dc776ac5-34c3-46bc-80a2-5b824e785458" />
 
 
 ## Technical Assignment: Demonstrated a completed exercise for our right and left motor cortex plot, and add your own third region of interest 
